@@ -185,6 +185,10 @@
      &   ' Hz, operator sigma/(2 pi) = ', SIGOP(MW)/ZPI, ' Hz (relative ', RMAX, ' > 1.E-5)'
         CALL SWRTERR(CLMSG)
       ENDIF
+!     ECHO THE ACHIEVED ERROR AS WELL AS THE TOLERANCE, SO THAT A RUN RECORDS HOW
+!     CLOSE ITS OPERATOR WAS WITHOUT HAVING TO BE BROKEN FIRST TO SEE THE NUMBER
+      WRITE(IU06,'(A,ES10.3,A,I0,A)') '   frequency check: max relative difference ', &
+     &   RMAX, ' at M = ', MW, ' (tolerance 1.E-5)'
 
 !*    3. ROW ARRAYS.
 !        -----------
